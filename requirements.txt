@@ -1,4 +1,4 @@
-pytest==8.4.2
+pytest==9.0.3
 requests==2.32.5
 jsonschema==4.25.1
 faker==37.8.0
